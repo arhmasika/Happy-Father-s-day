@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For My Big Bro 💙</title>
+
+  <style>
+    body {
+      background: linear-gradient(#6a11cb, #2575fc);
+      text-align: center;
+      font-family: Arial;
+      color: white;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 45px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.2);
+      padding: 20px;
+      border-radius: 20px;
+      max-width: 750px;
+      margin: auto;
+      font-size: 20px;
+      line-height: 1.8;
+      white-space: pre-wrap;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    img {
+      width: 250px;
+      border-radius: 20px;
+      margin-top: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+
+    .emoji {
+      position: absolute;
+      font-size: 28px;
+      animation: fall 6s linear infinite;
+    }
+
+    @keyframes fall {
+      0% {transform: translateY(-10%);}
+      100% {transform: translateY(110vh);}
+    }
+
+    .wishes {
+      margin-top: 20px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>👶💙 For My Big Brother</h1>
+
+<img src="https://raw.githubusercontent.com/arhmasika/Happy-Father-s-day/refs/heads/main/Screenshot_20260621-082149.jpg" />
+
+<div class="card" id="text"></div>
+
+<div class="wishes">
+  <h2>💙 Special Wishes</h2>
+  <p>
+    Wishing you happiness, peace, and strength in your journey as a father.<br><br>
+    Your little boy is growing beautifully 👶💙<br><br>
+    May your home always be filled with laughter, love, and blessings ✨<br><br>
+    I’m really proud of you, big bro 🎉
+  </p>
+</div>
+
+<script>
+const message = `Dear Big Brother,
+
+Just wanted to say I’m really proud of you 💙
+
+Watching you become a father and care for your child is something beautiful.
+
+Your son is almost 2 years now 👶💙 and I know you are doing your best for him every single day.
+
+May God continue to bless you, protect your family, and give you strength.
+
+You are doing an amazing job as a dad 🎉`;
+
+let i = 0;
+
+function typeWriter() {
+  if (i < message.length) {
+    document.getElementById("text").innerHTML += message.charAt(i);
+    i++;
+    setTimeout(typeWriter, 35);
+  }
+}
+typeWriter();
+
+// floating emojis
+const emojis = ["👶","💙","🎉","✨","🥳","🍼"];
+
+for(let i=0;i<40;i++){
+  let div = document.createElement("div");
+  div.classList.add("emoji");
+  div.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+  div.style.left = Math.random()*100 + "vw";
+  div.style.animationDuration = (3 + Math.random()*5) + "s";
+  document.body.appendChild(div);
+}
+</script>
+
+</body>
+</html>
